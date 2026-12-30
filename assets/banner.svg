@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">CodeNomad — Build with curiosity. Engineer with precision.</title>
+<desc id="desc">Graphite banner with electric blue and violet abstract lines and CodeNomad wordmark.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1020"/><stop offset="1" stop-color="#141229"/></linearGradient><linearGradient id="beam" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#24B8FF"/><stop offset="1" stop-color="#8B5CFF"/></linearGradient><pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#90A6DB" stroke-width="1" opacity=".10"/></pattern></defs>
+<rect width="1200" height="300" rx="18" fill="url(#bg)"/><rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+<path d="M0 0H1200" stroke="url(#beam)" stroke-width="8"/>
+<path d="M884 44L1082 44L1160 122L1160 246L1005 246L922 163Z" fill="none" stroke="#454B82" stroke-width="1.5"/>
+<path d="M973 54L1091 54L1144 107L1144 232L1027 232L935 140Z" fill="none" stroke="url(#beam)" stroke-width="3"/>
+<path d="M1037 89L1098 150L1037 211L976 150Z" fill="#141D3A" stroke="#7C6BFF" stroke-width="2"/>
+<path d="M1023 134L1005 150L1023 166M1051 134L1069 150L1051 166" stroke="#54D1FF" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1046 119L1028 181" stroke="#9675FF" stroke-width="3" stroke-linecap="round"/>
+<circle cx="973" cy="54" r="4" fill="#24B8FF"/><circle cx="1144" cy="232" r="4" fill="#8B5CFF"/>
+<text x="54" y="52" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="17" font-weight="600" letter-spacing="3.2" fill="#8BA1D4">INDEPENDENT BUILDER</text>
+<text x="50" y="142" font-family="Arial, Helvetica, sans-serif" font-size="88" font-weight="800" letter-spacing="-5" fill="#F2F4FF">Code<tspan fill="url(#beam)">Nomad</tspan></text>
+<text x="54" y="187" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="500" fill="#D9DEEF">Build with curiosity. Engineer with precision.</text>
+<path d="M54 217H698" stroke="#3B456B" stroke-width="1"/>
+<text x="54" y="251" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" letter-spacing="1.1" fill="#8EA2D1">DATA SCIENCE  /  APPLIED AI  /  PRODUCT ENGINEERING</text>
+</svg>
